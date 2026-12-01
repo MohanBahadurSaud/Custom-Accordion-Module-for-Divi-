@@ -172,6 +172,8 @@ class D5TutorialAccordionItem implements DependencyInterface
             ]
         );
 
+        $link_icon = self::render_link_icon($attrs);
+
         return HTMLUtility::render(
             [
                 'tag' => 'a',
@@ -180,7 +182,7 @@ class D5TutorialAccordionItem implements DependencyInterface
                     'href' => $link_url_value !== '' ? esc_url($link_url_value) : '#',
                 ],
                 'childrenSanitizer' => 'et_core_esc_previously',
-                'children' => $link_text_span,
+                'children' => $link_text_span . $link_icon,
             ]
         );
     }
@@ -240,20 +242,6 @@ class D5TutorialAccordionItem implements DependencyInterface
                 ]
             );
            
-
-            $link_icon = self::render_link_icon($attrs);
-            return HTMLUtility::render(
-                [
-                    'tag' => 'a',
-                    'attributes' => [
-                    'class' => 'd5_tut_accordion_item_link',
-                    'href' => $link_url_value !== '' ? esc_url($link_url_value) : '#',
-                ],
-                'childrenSanitizer' => 'et_core_esc_previously',
-                'children' => $link_text_span . $link_icon,
-                ]
-            );
-
             $module_inner = HTMLUtility::render(
                 [
                     'tag' => 'div',
