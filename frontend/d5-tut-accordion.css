@@ -124,9 +124,9 @@ Content Typography
 
 .d5_tut_accordion_item_content p {
   margin: 0px;
-  color: #31506f;
+  /* color: #31506f;
   font-size: 12px;
-  line-height: 1.6;
+  line-height: 1.6; */
 }
 
 /* =========================================
