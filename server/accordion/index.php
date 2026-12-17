@@ -87,7 +87,13 @@ class D5TutorialAccordion implements DependencyInterface
                             'attrName' => 'linkText',
                         ]
                     ),
-                    // global link icon
+                    // global note text
+                    $args['elements']->style(
+                        [
+                            'attrName' => 'noteText',
+                        ]
+                    ),
+                                        // global link icon
                     $args['elements']->style(
                         [
                             'attrName' => 'linkIcon',

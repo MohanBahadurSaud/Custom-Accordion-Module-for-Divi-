@@ -84,6 +84,10 @@ const ModuleStyles = ({ elements, settings, mode, state, noStyleTag }) => (
     {elements.style({
       attrName: "linkIcon",
     })}
+    {/* Global Note Text styles - styles every child Accordion Item's note text at once */}
+    {elements.style({
+      attrName: "noteText",
+    })}
     {elements.style({
       attrName: "content",
     })}
