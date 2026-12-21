@@ -438,6 +438,42 @@
         }
       }
     },
+
+    "imageDesign": {
+      "type": "object",
+      "selector": "{{selector}} .d5_tut_accordion_item_image_style_proxy",
+      "settings": {
+        "decoration": {
+          "sizing": {
+            "component": {
+              "props": {
+                "groupLabel": "Image Design",
+                "fieldLabel": "Image",
+                "fields": {
+                  "width": {},
+                  "height": {}
+                }
+              }
+            }
+          },
+          "border": {
+            "component": {
+              "props": {
+                "groupLabel": "Image Design Border"
+              }
+            }
+          },
+          "boxShadow": {
+            "component": {
+              "props": {
+                "groupLabel": "Image Design Shadow"
+              }
+            }
+          }
+        }
+      }
+    },
+
     "content": {
       "type": "object",
       "selector": "{{selector}} .d5_tut_accordion_item_content",

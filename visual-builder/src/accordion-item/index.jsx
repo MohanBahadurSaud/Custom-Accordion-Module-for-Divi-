@@ -86,6 +86,11 @@ const ModuleStyles = ({ elements, settings, mode, state, noStyleTag }) => (
     {elements.style({
       attrName: "icon",
     })}
+
+    {/* Image Design styles */}
+    {elements.style({
+      attrName: "imageDesign",
+    })}
   </StyleContainer>
 );
 
@@ -328,6 +333,11 @@ const AccordionItemEdit = ({ attrs, id, name, elements }) => {
           attrs?.itemImage?.innerContent?.desktop?.value?.url || ""
         }
       >
+        <div
+          className="d5_tut_accordion_item_image_style_proxy"
+          aria-hidden="true"
+        />
+
         <div
           className="d5_tut_accordion_item_title_wrap"
           onClick={handleTitleClick}
